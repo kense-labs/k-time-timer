@@ -1,6 +1,6 @@
 package {
     name = "time_timer"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K0049 K 定时器队列 (基础库 / 时间与日历)"
